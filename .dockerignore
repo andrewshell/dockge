@@ -8,6 +8,7 @@ tmp
 /private
 
 # Docker extra
+.impeccable
 docker
 frontend
 .editorconfig
